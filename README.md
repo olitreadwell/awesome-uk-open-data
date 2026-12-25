@@ -128,6 +128,8 @@ These cover most requests. Each one is listed in full under its publisher below.
 
 ### Registers and property
 
+- [Baywick](https://www.baywick.co.uk/developers/mcp/) - ⇄ API - ○ Open - Recorded house sales by postcode district for England and Wales, from HM Land Registry price paid data, through a free read-only MCP server with no key.
+
 - [Charity Commission Register of Charities](https://register-of-charities.charitycommission.gov.uk/) - ☑ Register - ○ Open - The Charity Commission register for England and Wales as a daily extract, published as JSON and tab-delimited files: charity records plus trustee, annual return, classification, area of operation and governing document tables.
 
 - [Companies House API](https://developer.company-information.service.gov.uk/) - ⇄ API - ◑ Key - Free JSON APIs for the UK company register: company profiles, officers, filings, and disqualified directors with an API key.
